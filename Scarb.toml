@@ -1,0 +1,17 @@
+[package]
+name = "nullpools_crosschain"
+version = "0.1.0"
+edition = "2024_07"
+
+[dependencies]
+starknet = "2.14.0"
+openzeppelin = "2.0.0"
+lz_utils = { path = "./node_modules/@layerzerolabs/protocol-starknet-v2/libs/lz_utils" }
+layerzero = { path = "./node_modules/@layerzerolabs/protocol-starknet-v2/layerzero" }
+
+[dev-dependencies]
+snforge_std = "0.53.0"
+
+[[target.starknet-contract]]
+sierra = true
+casm = true
