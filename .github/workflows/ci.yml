@@ -7,7 +7,7 @@ on:
   workflow_dispatch:
 
 permissions:
-  contents: read
+  contents: write
 
 concurrency:
   group: ci-${{ github.ref }}
@@ -33,5 +33,20 @@ jobs:
       - uses: foundry-rs/setup-snfoundry@v4
         with:
           starknet-foundry-version: 0.53.0
-      - run: scarb build
-      - run: snforge test
+      - name: Build and test
+        run: |
+          set +e
+          { scarb --version; snforge --version; echo "--- scarb build"; scarb build; echo "build exit: $?"; echo "--- snforge test"; snforge test; echo "test exit: $?"; } 2>&1 | tee /tmp/ci.log
+          echo "commit: $GITHUB_SHA" >> /tmp/ci.log
+          ! grep -qE "build exit: [1-9]|test exit: [1-9]" /tmp/ci.log
+      - name: Publish log to ci-logs branch
+        if: always()
+        run: |
+          git config user.name shahzty
+          git config user.email 255645547+shahzty@users.noreply.github.com
+          git checkout --orphan ci-logs-new
+          git rm -rf . -q
+          cp /tmp/ci.log ci.log
+          git add ci.log
+          git commit -q -m "ci log for $GITHUB_SHA" --author="shahzty <255645547+shahzty@users.noreply.github.com>"
+          git push -f origin HEAD:ci-logs
