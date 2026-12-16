@@ -10,7 +10,7 @@ lz_utils = { path = "./node_modules/@layerzerolabs/protocol-starknet-v2/libs/lz_
 layerzero = { path = "./node_modules/@layerzerolabs/protocol-starknet-v2/layerzero" }
 
 [dev-dependencies]
-snforge_std = "0.53.0"
+snforge_std = "0.65.0"
 
 [[target.starknet-contract]]
 sierra = true
