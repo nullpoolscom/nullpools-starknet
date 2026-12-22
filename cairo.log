@@ -1,0 +1,273 @@
+scarb 2.14.0 (682b29e13 2025-11-25)
+cairo: 2.14.0 (https://crates.io/crates/cairo-lang-compiler/2.14.0)
+sierra: 1.7.0
+arch: x86_64-unknown-linux-gnu
+snforge 0.65.0
+--- scarb build
+ Downloading snforge_scarb_plugin v0.65.0
+ Downloading snforge_std v0.65.0
+   Compiling nullpools_ledger v0.1.0 (/home/runner/work/nullpools-starknet/nullpools-starknet/Scarb.toml)
+    Finished `dev` profile target(s) in 5 seconds
+build exit: 0
+--- snforge test
+   Compiling snforge_scarb_plugin v0.65.0
+    Updating crates.io index
+    Blocking waiting for file lock on package cache
+    Blocking waiting for file lock on package cache
+ Downloading crates ...
+  Downloaded unicode-xid v0.2.6
+  Downloaded utf8_iter v1.1.0
+  Downloaded aho-corasick v1.1.5
+  Downloaded allocator-api2 v0.2.22
+  Downloaded autocfg v1.5.1
+  Downloaded utf_types v1.0.0
+  Downloaded bytes v1.12.2
+  Downloaded writeable v0.6.4
+  Downloaded cfg-if v1.0.5
+  Downloaded cfg_aliases v0.2.2
+  Downloaded yoke v0.8.4
+  Downloaded zerofrom v0.1.8
+  Downloaded zerovec v0.11.9
+  Downloaded xshell-macros v0.2.7
+  Downloaded yoke-derive v0.8.4
+  Downloaded zerovec-derive v0.11.7
+  Downloaded winnow v0.7.15
+  Downloaded zerofrom-derive v0.1.8
+  Downloaded zerotrie v0.2.5
+  Downloaded xshell v0.2.7
+  Downloaded xxhash-rust v0.8.21
+  Downloaded url v2.5.4
+  Downloaded data-encoding v2.11.1
+  Downloaded displaydoc v0.2.7
+  Downloaded either v1.19.0
+  Downloaded equivalent v1.0.3
+  Downloaded form_urlencoded v1.2.3
+  Downloaded hashbrown v0.17.2
+  Downloaded idna v1.1.0
+  Downloaded idna_adapter v1.2.2
+  Downloaded indexmap v2.14.2
+  Downloaded itertools v0.14.0
+  Downloaded libc v0.2.191
+  Downloaded litemap v0.8.3
+  Downloaded lock_api v0.4.14
+  Downloaded memchr v2.8.3
+  Downloaded num-traits v0.2.19
+  Downloaded once_cell v1.21.4
+  Downloaded parking_lot v0.12.5
+  Downloaded parking_lot_core v0.9.12
+  Downloaded percent-encoding v2.3.2
+  Downloaded potential_utf v0.1.6
+  Downloaded proc-macro2 v1.0.107
+  Downloaded quote v1.0.47
+  Downloaded scopeguard v1.2.0
+  Downloaded semver v1.0.28
+  Downloaded stable_deref_trait v1.2.1
+  Downloaded path-clean v1.0.1
+  Downloaded serde_spanned v0.6.9
+  Downloaded syn v2.0.119
+  Downloaded syn v3.0.10
+  Downloaded synstructure v0.14.0
+  Downloaded thiserror v2.0.21
+  Downloaded thiserror-impl v2.0.21
+  Downloaded tinystr v0.8.5
+  Downloaded unicode-ident v1.0.27
+  Downloaded unicode-properties v0.1.5
+  Downloaded borsh v1.8.1
+  Downloaded bumpalo v3.17.0
+  Downloaded num-integer v0.1.47
+  Downloaded rustc-hash v1.1.0
+  Downloaded tracing-core v0.1.36
+  Downloaded tracing v0.1.44
+  Downloaded cairo-lang-primitive-token v1.0.0
+  Downloaded genco-macros v0.17.10
+  Downloaded genco v0.17.10
+  Downloaded rustc-literal-escaper v0.0.5
+  Downloaded unescaper v0.1.10
+  Downloaded colored v3.1.1
+  Downloaded foldhash v0.1.5
+  Downloaded icu_properties v2.2.0
+  Downloaded hashbrown v0.15.5
+  Downloaded heck v0.4.1
+  Downloaded icu_normalizer v2.2.0
+  Downloaded icu_properties_data v2.2.0
+  Downloaded indoc v2.0.5
+  Downloaded icu_locale_core v2.2.0
+  Downloaded linkme-impl v0.3.38
+  Downloaded icu_collections v2.2.0
+  Downloaded linkme v0.3.38
+  Downloaded num-bigint v0.4.6
+  Downloaded oorandom v11.1.5
+  Downloaded icu_provider v2.2.0
+  Downloaded icu_normalizer_data v2.2.0
+  Downloaded pin-project-lite v0.2.18
+  Downloaded relative-path v1.9.3
+  Downloaded serde_derive v1.0.229
+  Downloaded serde v1.0.229
+  Downloaded regex-syntax v0.8.12
+  Downloaded smallvec v1.16.6
+  Downloaded serde_core v1.0.229
+  Downloaded smol_str v0.3.2
+  Downloaded toml_write v0.1.2
+  Downloaded tracing-attributes v0.1.31
+  Downloaded triomphe v0.1.17
+  Downloaded toml v0.8.23
+  Downloaded regex-automata v0.4.19
+  Downloaded toml_datetime v0.6.11
+  Downloaded toml_edit v0.22.27
+  Downloaded regex v1.13.2
+  Downloaded cairo-lang-macro-attributes v0.2.1
+  Downloaded cairo-lang-quote v0.2.0
+  Downloaded cairo-lang-debug v2.12.3
+  Downloaded cairo-lang-macro-stable v2.0.0
+  Downloaded cairo-lang-diagnostics v2.12.3
+  Downloaded ra-ap-rustc_parse_format v0.138.0
+  Downloaded cairo-lang-macro v0.2.2
+  Downloaded ra-ap-rustc_lexer v0.138.0
+  Downloaded rust-analyzer-salsa-macros v0.17.0-pre.6
+  Downloaded scarb-stable-hash v1.0.0
+  Downloaded cairo-lang-filesystem v2.12.3
+  Downloaded cairo-lang-utils v2.12.3
+  Downloaded cairo-lang-syntax-codegen v2.12.4
+  Downloaded cairo-lang-parser v2.12.3
+  Downloaded cairo-lang-syntax v2.12.3
+  Downloaded rust-analyzer-salsa v0.17.0-pre.6
+    Blocking waiting for file lock on package cache
+   Compiling proc-macro2 v1.0.107
+   Compiling unicode-ident v1.0.27
+   Compiling quote v1.0.47
+   Compiling serde_core v1.0.229
+   Compiling stable_deref_trait v1.2.1
+   Compiling serde v1.0.229
+   Compiling smallvec v1.16.6
+   Compiling equivalent v1.0.3
+   Compiling autocfg v1.5.1
+   Compiling hashbrown v0.17.2
+   Compiling num-traits v0.2.19
+   Compiling libc v0.2.191
+   Compiling parking_lot_core v0.9.12
+   Compiling syn v3.0.10
+   Compiling syn v2.0.119
+   Compiling indexmap v2.14.2
+   Compiling num-integer v0.1.47
+   Compiling cfg-if v1.0.5
+   Compiling utf_types v1.0.0
+   Compiling writeable v0.6.4
+   Compiling allocator-api2 v0.2.22
+   Compiling synstructure v0.14.0
+   Compiling either v1.19.0
+   Compiling foldhash v0.1.5
+   Compiling once_cell v1.21.4
+   Compiling scopeguard v1.2.0
+   Compiling litemap v0.8.3
+   Compiling lock_api v0.4.14
+   Compiling tracing-core v0.1.36
+   Compiling itertools v0.14.0
+   Compiling serde_derive v1.0.229
+   Compiling zerofrom-derive v0.1.8
+   Compiling yoke-derive v0.8.4
+   Compiling zerovec-derive v0.11.7
+   Compiling zerofrom v0.1.8
+   Compiling displaydoc v0.2.7
+   Compiling yoke v0.8.4
+   Compiling tracing-attributes v0.1.31
+   Compiling zerotrie v0.2.5
+   Compiling zerovec v0.11.9
+   Compiling utf8_iter v1.1.0
+   Compiling tinystr v0.8.5
+   Compiling potential_utf v0.1.6
+   Compiling icu_properties_data v2.2.0
+   Compiling smol_str v0.3.2
+   Compiling icu_locale_core v2.2.0
+   Compiling hashbrown v0.15.5
+   Compiling serde_spanned v0.6.9
+   Compiling toml_datetime v0.6.11
+   Compiling num-bigint v0.4.6
+   Compiling heck v0.4.1
+   Compiling toml_write v0.1.2
+   Compiling winnow v0.7.15
+   Compiling pin-project-lite v0.2.18
+   Compiling icu_normalizer_data v2.2.0
+   Compiling tracing v0.1.44
+   Compiling icu_provider v2.2.0
+   Compiling rust-analyzer-salsa-macros v0.17.0-pre.6
+   Compiling cairo-lang-utils v2.12.3
+   Compiling toml_edit v0.22.27
+   Compiling icu_collections v2.2.0
+   Compiling triomphe v0.1.17
+   Compiling parking_lot v0.12.5
+   Compiling oorandom v11.1.5
+   Compiling rustc-hash v1.1.0
+   Compiling thiserror v2.0.21
+   Compiling genco-macros v0.17.10
+   Compiling rust-analyzer-salsa v0.17.0-pre.6
+   Compiling cairo-lang-debug v2.12.3
+   Compiling toml v0.8.23
+   Compiling thiserror-impl v2.0.21
+   Compiling semver v1.0.28
+   Compiling memchr v2.8.3
+   Compiling unicode-xid v0.2.6
+   Compiling linkme-impl v0.3.38
+   Compiling unicode-properties v0.1.5
+   Compiling path-clean v1.0.1
+   Compiling ra-ap-rustc_lexer v0.138.0
+   Compiling cairo-lang-filesystem v2.12.3
+   Compiling icu_normalizer v2.2.0
+   Compiling icu_properties v2.2.0
+   Compiling xshell-macros v0.2.7
+   Compiling linkme v0.3.38
+   Compiling cairo-lang-primitive-token v1.0.0
+   Compiling rustc-literal-escaper v0.0.5
+   Compiling data-encoding v2.11.1
+   Compiling relative-path v1.9.3
+   Compiling xxhash-rust v0.8.21
+   Compiling genco v0.17.10
+   Compiling scarb-stable-hash v1.0.0
+   Compiling aho-corasick v1.1.5
+   Compiling ra-ap-rustc_parse_format v0.138.0
+   Compiling xshell v0.2.7
+   Compiling idna_adapter v1.2.2
+   Compiling unescaper v0.1.10
+   Compiling percent-encoding v2.3.2
+   Compiling regex-syntax v0.8.12
+   Compiling form_urlencoded v1.2.3
+   Compiling cairo-lang-syntax v2.12.3
+   Compiling idna v1.1.0
+   Compiling regex-automata v0.4.19
+   Compiling cairo-lang-syntax-codegen v2.12.4
+   Compiling cairo-lang-quote v0.2.0
+   Compiling cairo-lang-macro-attributes v0.2.1
+   Compiling cairo-lang-diagnostics v2.12.3
+   Compiling colored v3.1.1
+   Compiling cairo-lang-macro-stable v2.0.0
+   Compiling bumpalo v3.17.0
+   Compiling cairo-lang-macro v0.2.2
+   Compiling regex v1.13.2
+   Compiling cairo-lang-parser v2.12.3
+   Compiling url v2.5.4
+   Compiling indoc v2.0.5
+   Compiling snforge_scarb_plugin v0.65.0 (/home/runner/.cache/scarb/registry/src/scarbs.xyz-9djtpev4jug5q/snforge_scarb_plugin-0.65.0)
+    Finished `release` profile [optimized] target(s) in 51.98s
+   Compiling test(nullpools_ledger_unittest) nullpools_ledger v0.1.0 (/home/runner/work/nullpools-starknet/nullpools-starknet/Scarb.toml)
+   Compiling test(nullpools_ledger_integrationtest) nullpools_ledger_integrationtest v0.1.0 (/home/runner/work/nullpools-starknet/nullpools-starknet/Scarb.toml)
+    Finished `dev` profile target(s) in 55 seconds
+
+
+Collected 12 test(s) from nullpools_ledger package
+Running 12 test(s) from tests/
+[PASS] nullpools_ledger_integrationtest::test_ledger::pool_order_with_route_is_rejected (l1_gas: ~0, l1_data_gas: ~96, l2_gas: ~14034960)
+[PASS] nullpools_ledger_integrationtest::test_ledger::deadline_beyond_a_week_is_rejected (l1_gas: ~0, l1_data_gas: ~96, l2_gas: ~13872500)
+[PASS] nullpools_ledger_integrationtest::test_ledger::withdraw_order_emits_one_event (l1_gas: ~0, l1_data_gas: ~96, l2_gas: ~15149010)
+[PASS] nullpools_ledger_integrationtest::test_ledger::wrong_signature_length_is_rejected (l1_gas: ~0, l1_data_gas: ~96, l2_gas: ~6162530)
+[PASS] nullpools_ledger_integrationtest::test_ledger::register_cancel_and_report_emit_events (l1_gas: ~0, l1_data_gas: ~96, l2_gas: ~14315630)
+[PASS] nullpools_ledger_integrationtest::test_ledger::withdraw_with_route_is_rejected (l1_gas: ~0, l1_data_gas: ~96, l2_gas: ~14034960)
+[PASS] nullpools_ledger_integrationtest::test_ledger::swap_without_route_is_rejected (l1_gas: ~0, l1_data_gas: ~96, l2_gas: ~13872500)
+[PASS] nullpools_ledger_integrationtest::test_ledger::kind_above_claim_fees_is_rejected (l1_gas: ~0, l1_data_gas: ~96, l2_gas: ~13871260)
+[PASS] nullpools_ledger_integrationtest::test_ledger::expired_order_is_rejected (l1_gas: ~0, l1_data_gas: ~96, l2_gas: ~13872500)
+[PASS] nullpools_ledger_integrationtest::test_ledger::oversized_vault_value_is_rejected (l1_gas: ~0, l1_data_gas: ~96, l2_gas: ~13871350)
+[PASS] nullpools_ledger_integrationtest::test_ledger::pool_order_kinds_are_accepted_without_a_route (l1_gas: ~0, l1_data_gas: ~96, l2_gas: ~73304460)
+[PASS] nullpools_ledger_integrationtest::test_ledger::swap_order_with_route_is_accepted (l1_gas: ~0, l1_data_gas: ~96, l2_gas: ~15562610)
+Running 0 test(s) from src/
+Tests: 12 passed, 0 failed, 0 ignored, 0 filtered out
+
+test exit: 0
+commit: 2f98e5bd9dd0eb76b654b4e5d4e30299c04da237
